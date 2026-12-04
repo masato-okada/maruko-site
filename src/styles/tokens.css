@@ -1,0 +1,55 @@
+/* Design tokens. Every colour and font on the site goes through these. */
+:root {
+  /* Company blue, inherited from the first site, as the one accent. */
+  --accent: #245b9a;
+  --accent-deep: #19426f;
+  --accent-ink: #ffffff;
+
+  /* Cool paper ground, a step warmer than pure white, so photographs read as the brightest thing. */
+  --bg: #f3f5f7;
+  --surface: #e8ecf0;
+  --line: #d3dae2;
+  --ink: #121a26;
+  --muted: #5a6778;
+
+  /* The dark band and the closing: the blue taken down to near-black. */
+  --bg-dark: #0d1726;
+  --surface-dark: #142238;
+  --line-dark: #27354b;
+  --ink-dark: #eef2f7;
+  --muted-dark: #9aa8ba;
+
+  /* Type. Headlines at 400 in a serif; text in a grotesk. Latin faces first, JP fallbacks after. */
+  --font-display: 'Newsreader', 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+  --font-text: 'Hanken Grotesk', 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+
+  --h1: clamp(32px, 5.6vw, 84px);
+  --h2: clamp(30px, 3.2vw, 46px);
+  --h3: clamp(20px, 1.5vw, 24px);
+  --lead: clamp(17px, 1.3vw, 20px);
+  --text: 16px;
+  --small: 14px;
+
+  /* Layout */
+  --wrap: 1280px;
+  --gutter: clamp(20px, 4vw, 64px);
+  --padt: 120px;
+  --padb: 96px;
+  --col-gap: 32px;
+  --r: 10px;
+  --r-lg: 18px;
+
+  /* Motion. One ease for entrances, one for hover; durations by frequency. */
+  --ease-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-hover: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --dur-hover: 180ms;
+  --dur-press: 90ms;
+  --dur-enter: 800ms;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --padt: 96px;
+    --padb: 64px;
+  }
+}
