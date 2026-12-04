@@ -1,0 +1,29 @@
+.words {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(28px, 3.6vw, 54px);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  max-width: 24em;
+}
+
+.words span {
+  color: color-mix(in srgb, var(--ink) 28%, var(--bg));
+  transition: color 320ms var(--ease-hover);
+}
+
+.words span.is-on {
+  color: var(--ink);
+}
+
+.words span.words__accent.is-on {
+  color: var(--accent);
+}
+
+.section--dark .words span {
+  color: color-mix(in srgb, var(--ink-dark) 25%, var(--bg-dark));
+}
+
+.section--dark .words span.is-on {
+  color: var(--ink-dark);
+}
